@@ -330,6 +330,10 @@
     "response": "📺 Follow Mr. Bill on Rumble! 🇺🇸 | 📺 https://rumble.com/user/OnlyaMrBill",
     "aliases": ["billr", "mrbillr"]
   },
+  "mbt": {
+    "response": "📺 Follow Mr. Bill on Twitch! 🇺🇸 | 📺 https://twitch.tv/OnlyaMrBill",
+    "aliases": ["mbtw", "billt", "mrbillt"]
+  },
   "mbx": {
     "response": "💬 Follow Mr. Bill on X! 🇺🇸 | 💬 https://x.com/OnlyaMrBill",
     "aliases": ["billx", "mrbillx"]
