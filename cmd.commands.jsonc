@@ -359,8 +359,12 @@
     "aliases": ["nico$", "nicooregon$"]
   },
   "ntk": {
-    "response": "📢 NTK Reports 🇺🇸 | 📺 https://youtube.com/@NTKReports | 📺 https://youtube.com/@BugOutCabin | (New) 📺 https://youtube.com/@RedWireReports | 💬 https://x.com/@RedWireReports",
-    "aliases": ["nottina", "kotex", "not", "ntk2", "ntk$"]
+    "response": "📢 NTK Reports 🇺🇸 | 📺 https://youtube.com/@NTKReports | 💬 https://x.com/NotTinaKotex | 💸 https://buymeacoffee.com/nottinakotex",
+    "aliases": ["nottina", "kotex", "not", "ntk$"]
+  },
+  "ntk2": {
+    "response": "📣 NTK Reports (More) 🇺🇸 | 📺 https://youtube.com/@RedWireReports | 📺 https://youtube.com/@BugOutCabin | 📺 https://youtube.com/@PNWBikeTrails",
+    "aliases": ["nottina2", "kotex2", "not2"]
   },
   "pa": {
     "response": "📢 Portland Andy 🇺🇸 | 📺 https://youtube.com/@PortlandAndy | 💬 https://x.com/ThePortlandAndy | 🔗 https://linktr.ee/portlandandy",
