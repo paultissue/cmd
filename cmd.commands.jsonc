@@ -78,10 +78,6 @@
   },
 
   // General Commands
-  "!": {
-    "response": "ℹ️ The views, opinions, comments, and statements expressed by guests, callers, chat participants, interview subjects, or individuals featured in restreamed content are their own and do not necessarily reflect the views, opinions, or positions of the host, channel, producers, affiliates, moderators, or sponsors.",
-    "aliases": ["disclaimer", "opinion"]
-  },
   "f": {
     "response": "ℹ️ This video uses fair use for the purpose of criticism, commentary, satire, news reporting, teaching, education, and research. Thank you for your attention to this matter.",
     "aliases": ["fu", "fair", "fairuse"]
@@ -97,6 +93,10 @@
   "m": {
     "response": "🔇 Sound muted for privacy and/or security purposes. Please stand by... 🔇",
     "aliases": ["mute", "muted", "priv", "privacy", "sec", "security"]
+  },
+  "o": {
+    "response": "ℹ️ The views and opinions expressed during this stream are those of the speakers and do not necessarily reflect the views of the host, channel, moderators, affiliates, or sponsors.",
+    "aliases": ["opinion", "disclaimer"]
   },
   "r": {
     "response": "⚠️ Please be respectful to others in this chat. Those determined to be disruptive are subject to timeouts or permanent removal from the chat.",
