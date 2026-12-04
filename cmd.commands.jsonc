@@ -78,6 +78,10 @@
   },
 
   // General Commands
+  "!": {
+    "response": "ℹ️ The views, opinions, comments, and statements expressed by guests, callers, chat participants, interview subjects, or individuals featured in restreamed content are their own and do not necessarily reflect the views, opinions, or positions of the host, channel, producers, affiliates, moderators, or sponsors.",
+    "aliases": ["disclaimer", "opinion"]
+  },
   "f": {
     "response": "ℹ️ This video uses fair use for the purpose of criticism, commentary, satire, news reporting, teaching, education, and research. Thank you for your attention to this matter.",
     "aliases": ["fu", "fair", "fairuse"]
