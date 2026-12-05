@@ -151,7 +151,7 @@
     "aliases": ["ari$", "th$"]
   },
   "ao": {
-    "response": "📢 The Angry Oregonian 🇺🇸 | 📺 https://youtube.com/@TheAngryOregonian1776 | 💬 https://x.com/AOregonian | 💸 https://cash.app/TheAngryOregonian | 💸 https://venmo.com/u/TheAngryOregonian",
+    "response": "📢 The Angry Oregonian 🇺🇸 | 📺 https://youtube.com/@TheAngryOregonian1776 | 📺 https://kick.com/the-angry-oregonian | 💬 https://x.com/AOregonian | 💸 https://cash.app/TheAngryOregonian | 💸 https://venmo.com/u/TheAngryOregonian",
     "aliases": ["angry"]
   },
   "ao$": {
@@ -165,6 +165,10 @@
   "ao2": {
     "response": "📣 The Angry Oregonian (More) 🇺🇸 | 📺 https://youtube.com/@doggonahogg3607 | 🎶 https://suno.com/@biggdoggsofftheporch | ✉ biggdoggsofftheporch@gmail.com",
     "aliases": ["angry2"]
+  },
+  "aok": {
+    "response": "📺 Follow The Angry Oregonian on Kick! 🇺🇸 | 📺 https://kick.com/the-angry-oregonian",
+    "aliases": ["angryk"]
   },
   "aogsg$": {
     "response": "🤲 Support The Angry Oregonian and LadyA with GiveSendGo! 🇺🇸 | 🤲 https://www.givesendgo.com/help-a-proud-family-through-two-medical- | Thank you!",
@@ -195,7 +199,7 @@
     "aliases": ["chris$", "chrissims$", "chrisxsims$"]
   },
   "cs2": {
-    "response": "📣 Chris Sims (More) 🇺🇸 | 📺 https://kick.com/ChrisxSims | 💬 https://instagram.com/ChrisxSims1 | 💸 https://venmo.com/u/ChrisxSims",
+    "response": "📣 Chris Sims (More) 🇺🇸 | 📺 https://.com/ChrisxSims | 💬 https://instagram.com/ChrisxSims1 | 💸 https://venmo.com/u/ChrisxSims",
     "aliases": ["chris2", "chrissims2", "chrisxsims2"]
   },
   "csca$": {
