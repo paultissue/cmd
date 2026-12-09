@@ -151,7 +151,7 @@
           <td>🧩 Riddle: [Logic] What has keys that open no locks, space but no room, and you can enter but not go outside?</td>
         </tr>
         <tr>
-          <td><code>!cmd solve</code></td>
+          <td><code>!cmd solution</code></td>
           <td>💡 Riddle Answer: A keyboard</td>
         </tr>
       </tbody>
@@ -435,7 +435,7 @@
       </tbody>
     </table>
 
-    <h3>Riddle Commands Reference (!cmd riddle / !cmd solve)</h3>
+    <h3>Riddle Commands Reference (!cmd riddle / !cmd solution)</h3>
     <p>The riddle system fetches riddles by category (or at random) and stores the active answer per user and channel context.</p>
 
     <h4>1. Command Overview</h4>
@@ -454,15 +454,15 @@
           <td>Fetches a riddle from the Riddles API (random category if omitted).</td>
         </tr>
         <tr>
-          <td><code>!cmd solve</code></td>
-          <td>solve, sol, riddlea, ra, solution</td>
+          <td><code>!cmd solution</code></td>
+          <td>solution, solve, sol</td>
           <td>Retrieves the answer for the active <strong>!cmd riddle</strong> question.</td>
         </tr>
       </tbody>
     </table>
 
     <h4>2. Answer Tracking Behavior</h4>
-    <p>Invoking <code>!cmd riddle</code> again for the same user and channel context overwrites the previous active riddle's answer, so <code>!cmd solve</code> always returns the answer to the most recent riddle. Riddle answers are stored separately from <code>!cmd q</code> and <code>!cmd q2</code> trivia answers.</p>
+    <p>Invoking <code>!cmd riddle</code> again for the same user and channel context overwrites the previous active riddle's answer, so <code>!cmd solution</code> always returns the answer to the most recent riddle. Riddle answers are stored separately from <code>!cmd q</code> and <code>!cmd q2</code> trivia answers.</p>
 
     <h4>3. Supported Categories &amp; Short Aliases</h4>
     <p>Pass a category name or shortcut alias as the first argument (e.g., <code>!cmd riddle logic</code> or <code>!cmd rid sci</code>). Omitting the argument picks randomly from <code>funny</code>, <code>math</code>, <code>logic</code>, <code>mystery</code>, and <code>science</code>.</p>
@@ -537,7 +537,7 @@
           <td>Request a <strong>Science</strong> riddle.</td>
         </tr>
         <tr>
-          <td><code>!cmd solve</code></td>
+          <td><code>!cmd solution</code></td>
           <td>View the answer to the last requested riddle.</td>
         </tr>
       </tbody>
