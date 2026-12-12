@@ -216,7 +216,7 @@
   },
   "csk": {
     "response": "📺 Follow Chris Sims on Kick! 🇺🇸 | 📺 https://kick.com/ChrisxSims",
-    "aliases": ["chrisk", "chrissimsk", "chrisxsimsk"]
+    "aliases": ["chrisk", "chriimsk", "chrisxsimsk"]
   },
   "csvm$": {
     "response": "💸 Support Chris Sims on Venmo! 🇺🇸 | 💸 https://venmo.com/u/ChrisxSims | Thank you!",
@@ -415,11 +415,11 @@
     "aliases": ["nicksortor", "sortor2", "sortor$"]
   },
   "ss": {
-    "response": "📢 Scuba Steve 🇺🇸 | 📺 https://youtube.com/@scubasteve026 | 💬 https://x.com/ScubaSteve026 | 💸 https://cash.app/ScubaSteve02626",
+    "response": "📢 Scuba Steve 🇺🇸 | 📺 https://youtube.com/@scubasteve026 | 💬 https://x.com/ScubaSteve026 | 💸 https://cash.app/ScubaSteve02626 | 🛒 https://scuba-steve-shop.fourthwall.com",
     "aliases": ["scuba", "steve", "scubasteve", "ss2"]
   },
   "ss$": {
-    "response": "💸 Support Scuba Steve 🇺🇸 | 💸 https://cash.app/ScubaSteve02626 | Thank you!",
+    "response": "💸 Support Scuba Steve 🇺🇸 | 💸 https://cash.app/ScubaSteve02626 | 🛒 https://scuba-steve-shop.fourthwall.com | Thank you!",
     "aliases": ["scuba$", "steve$", "scubasteve$"]
   },
   "ssx": {
