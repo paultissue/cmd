@@ -596,7 +596,7 @@
   },
   "dg": {
     "response": "📢 Graff's Rustik Oddities (DocG) 🇺🇸 | 📺 https://youtube.com/@DOC-G-GRAFFS-RUSTIK-ODDITIES | 🛒 https://etsy.com/shop/GRAFFSRUSTIKODDITIES | 🛒 https://doc-rey-shop.fourthwall.com",
-    "aliases": ["docg", "dg2"]
+    "aliases": ["docg"]
   },
   "dg$": {
     "response": "🛒 Support Graff's Rustik Oddities (DocG) 🇺🇸 | 🛒 Art & Crafts/Gifts: https://etsy.com/shop/GRAFFSRUSTIKODDITIES | 🛒 Apparel: https://doc-rey-shop.fourthwall.com | ✉ admin@graffsrustikoddities.com",
@@ -605,6 +605,10 @@
   "dg@": {
     "response": "✉ Email Graff's Rustik Oddities (DocG) 🇺🇸 | ✉ admin@graffsrustikoddities.com",
     "aliases": ["docg@"]
+  },
+  "dg2": {
+    "response": "📢 DocG's Channels (More) 🇺🇸 | 📺 https://youtube.com/@DOC-G-GRAFFS-RUSTIK-ODDITIES | 📺  https://youtube.com/@DOCG-CHUDPATROL-APPALACHIANDIV",
+    "aliases": ["docg2", "dg2"]
   },
   "br": {
     "response": "📢 Black Rebel 🇺🇸 | 📺 https://youtube.com/@SpaceForceUSA_ | 💬 https://x.com/RealBlackRebel_ | 💸 https://cash.app/SpaceForceUSA1",
