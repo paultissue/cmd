@@ -182,6 +182,10 @@
     "response": "📺 Subscribe to The Angry Oregonian on YouTube! 🇺🇸 | 📺 https://youtube.com/@TheAngryOregonian1776",
     "aliases": ["angryyt"]
   },
+  "aox": {
+    "response": "📺 Follow The Angry Oregonian on X/Twitter! 🇺🇸 | 📺  https://x.com/AOregonian",
+    "aliases": ["angryx"]
+  },
   "bcp": {
     "response": "📢 TheBCPreacher (BCP) 🇺🇸 | 📺 https://youtube.com/@TheBCPreacher | 💬 https://x.com/thebcpreacher | 🔗 https://linktr.ee/thebcpreacher",
     "aliases": ["bc", "preacher", "thebcpreacher", "quincy", "bcp2", "bcp$"]
