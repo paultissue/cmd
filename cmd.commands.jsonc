@@ -34,6 +34,10 @@
     "response": "👥 Posts the number of subscribers or followers for this channel | Usage: !cmd subs [channel] | [channel] is optional",
     "aliases": ["subs", "subscribers", "follows", "followers"]
   },
+  "share": {
+    "response": "↗ Posts a link to this live stream to share - YouTube Only",
+    "aliases": ["stream"]
+  },
   "t": {
     "response": "🕒 Posts the current West Coast and East Coast U.S. time",
     "aliases": ["time","clock"]
