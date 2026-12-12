@@ -35,7 +35,7 @@
     "aliases": ["subs", "subscribers", "follows", "followers"]
   },
   "share": {
-    "response": "↗ Posts a link to this live stream to share - YouTube Only",
+    "response": "↗ Posts a link to this live stream to share",
     "aliases": ["stream"]
   },
   "t": {
