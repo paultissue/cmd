@@ -35,7 +35,7 @@
     "aliases": ["subs", "subscribers", "follows", "followers"]
   },
   "share": {
-    "response": "↗ Posts a link to this live stream to share",
+    "response": "↗ Posts a link to this live stream to share with others",
     "aliases": ["stream"]
   },
   "t": {
@@ -105,10 +105,6 @@
   "r": {
     "response": "⚠️ Please be respectful to others in this chat. Those determined to be disruptive are subject to timeouts or permanent removal from the chat.",
     "aliases": ["respect"]
-  },
-  "share": {
-    "response": "↗️ Share this stream and channel with friends and family and on social media everywhere! | Thank you!",
-    "aliases": ["stream"]
   },
   "sp": {
     "response": "⚠️ To keep the conversation readable, please refrain from repetitive posts, excessive capitalization, and emoji spam. Failure to follow these guidelines may lead to chat privileges being revoked.",
