@@ -542,6 +542,10 @@
     "response": "📢 Sara Gonzales 🇺🇸 | 📺 https://youtube.com/@saragonzalesunfiltered | 💬 https://x.com/SaraGonzalesTX | 🛒 https://shop.blazemedia.com/collections/sara-gonzales",
     "aliases": ["sara", "gonzales", "sg2", "sg$"]
   },
+  "yb": {
+    "response": "📢 Young Bob 🇬🇧 | 📺 https://youtube.com/@YoungBobRB | 💬 https://x.com/YoungBobRB | 🔗 https://www.projectbritannia.org",
+    "aliases": ["bob", "young", "youngbob"]
+  },
 
   // Restreamers Commands
   "hcr": {
