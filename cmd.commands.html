@@ -291,12 +291,14 @@
     </table>
 
     <h4>3. Supported Categories &amp; Short Aliases</h4>
-    <p>Pass a category name or shortcut alias as the first argument (e.g., <code>!cmd q history</code> or <code>!cmd q2- geo</code>). Chat category listings omit short aliases to stay under 200 characters.</p>
+    <p>Pass a category name or shortcut alias as the first argument (e.g., <code>!cmd q history</code> or <code>!cmd q2- geo</code>). Passing <code>categories</code>, <code>category</code>, <code>list</code>, <code>docs</code>, <code>help</code>, or <code>?</code> returns the list of allowed categories.</p>
     <table>
       <thead>
         <tr>
           <th>Category</th>
           <th>Keywords</th>
+          <th>Shorts</th>
+          <th>Letters</th>
           <th>TriviaAPI</th>
           <th>OpenTDB</th>
         </tr>
@@ -305,62 +307,90 @@
         <tr>
           <td>Arts &amp; Literature</td>
           <td><code>arts</code>, <code>books</code>, <code>literature</code></td>
+          <td><code>art</code>, <code>book</code>, <code>lit</code></td>
+          <td><code>a</code>, <code>b</code>, <code>l</code></td>
           <td>arts_and_literature</td>
           <td>Entertainment: Books</td>
         </tr>
         <tr>
           <td>Film &amp; Television</td>
           <td><code>entertain</code>, <code>movies</code>, <code>television</code></td>
+          <td><code>ent</code>, <code>mov</code>, <code>tv</code></td>
+          <td><code>e</code>, <code>f</code>, <code>m</code>, <code>t</code></td>
           <td>film_and_tv</td>
           <td>Entertainment: Film</td>
         </tr>
         <tr>
           <td>General Knowledge</td>
           <td><code>knowledge</code></td>
+          <td><code>know</code></td>
+          <td><code>k</code></td>
           <td>general_knowledge</td>
           <td>General Knowledge</td>
         </tr>
         <tr>
           <td>Geography</td>
           <td><code>geography</code></td>
+          <td><code>geo</code></td>
+          <td><code>g</code></td>
           <td>geography</td>
           <td>Geography</td>
         </tr>
         <tr>
           <td>History</td>
           <td><code>history</code></td>
+          <td><code>hist</code></td>
+          <td><code>h</code></td>
           <td>history</td>
           <td>History</td>
         </tr>
         <tr>
           <td>Politics</td>
           <td><code>politics</code></td>
+          <td><code>pol</code></td>
+          <td><code>p</code></td>
           <td>history</td>
           <td>Politics</td>
         </tr>
         <tr>
           <td>Music</td>
           <td><code>music</code></td>
+          <td><code>mus</code></td>
+          <td><code>u</code></td>
           <td>music</td>
           <td>Entertainment: Music</td>
         </tr>
         <tr>
           <td>Science &amp; Nature</td>
           <td><code>nature</code>, <code>science</code></td>
+          <td><code>nat</code>, <code>sci</code></td>
+          <td><code>c</code>, <code>n</code></td>
           <td>science</td>
           <td>Science &amp; Nature</td>
         </tr>
         <tr>
           <td>Society &amp; Culture / Mythology</td>
           <td><code>culture</code>, <code>mythology</code>, <code>social</code></td>
+          <td><code>cult</code>, <code>myth</code>, <code>soc</code></td>
+          <td><code>y</code></td>
           <td>society_and_culture</td>
           <td>Mythology</td>
         </tr>
         <tr>
           <td>Sports &amp; Leisure</td>
           <td><code>leisure</code>, <code>sports</code></td>
+          <td><code>spo</code></td>
+          <td><code>s</code></td>
           <td>sport_and_leisure</td>
           <td>Sports</td>
+        </tr>
+        <tr>
+          <td>Categories</td>
+          <td><code>categories</code>, <code>category</code>, <code>list</code>, <code>docs</code>, <code>help</code>, <code>?</code></td>
+          <td>—</td>
+          <td><code>?</code></td>
+          <td>---</td>
+          <td>---</td>
         </tr>
       </tbody>
     </table>
@@ -377,6 +407,14 @@
         <tr>
           <td><code>!cmd q</code></td>
           <td>Request a random Trivia API question (random difficulty, any category).</td>
+        </tr>
+        <tr>
+          <td><code>!cmd q categories</code></td>
+          <td>List allowed trivia categories (also supports <code>category</code>, <code>list</code>, <code>docs</code>, <code>help</code>, and <code>?</code>).</td>
+        </tr>
+        <tr>
+          <td><code>!cmd q2 ?</code></td>
+          <td>List allowed trivia categories via OpenTDB command alias.</td>
         </tr>
         <tr>
           <td><code>!cmd q- history</code></td>
@@ -453,7 +491,7 @@
     <p>Invoking <code>!cmd riddle</code> again for the same user and channel context overwrites the previous active riddle's answer, so <code>!cmd solution</code> always returns the answer to the most recent riddle. Riddle answers are stored separately from <code>!cmd q</code> and <code>!cmd q2</code> trivia answers.</p>
 
     <h4>3. Supported Categories &amp; Short Aliases</h4>
-    <p>Pass a category name or shortcut alias as the first argument (e.g., <code>!cmd riddle logic</code> or <code>!cmd rid sci</code>). Omitting the argument picks randomly from <code>funny</code>, <code>math</code>, <code>logic</code>, <code>mystery</code>, and <code>science</code>.</p>
+    <p>Pass a category name or shortcut alias as the first argument (e.g., <code>!cmd riddle logic</code> or <code>!cmd rid sci</code>). Omitting the argument picks randomly from <code>funny</code>, <code>math</code>, <code>logic</code>, <code>mystery</code>, and <code>science</code>. Passing <code>categories</code>, <code>lists</code>, <code>docs</code>, <code>help</code>, or <code>?</code> lists the supported riddle categories.</p>
     <table>
       <thead>
         <tr>
@@ -494,6 +532,12 @@
           <td><code>sci</code></td>
           <td><code>c</code>, <code>s</code></td>
         </tr>
+        <tr>
+          <td>categories</td>
+          <td><code>categories</code></td>
+          <td><code>lists</code>, <code>docs</code>, <code>help</code></td>
+          <td><code>?</code></td>
+        </tr>
       </tbody>
     </table>
 
@@ -509,6 +553,14 @@
         <tr>
           <td><code>!cmd riddle</code></td>
           <td>Request a riddle from a random supported category.</td>
+        </tr>
+        <tr>
+          <td><code>!cmd riddle categories</code></td>
+          <td>List supported riddle categories (also supports <code>lists</code>, <code>docs</code>, <code>help</code>, and <code>?</code>).</td>
+        </tr>
+        <tr>
+          <td><code>!cmd rid ?</code></td>
+          <td>List supported riddle categories via shortcut alias.</td>
         </tr>
         <tr>
           <td><code>!cmd rid log</code></td>
