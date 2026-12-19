@@ -30,6 +30,10 @@
     "response": "❓ Question2: Posts a random Trivia Question (Open Trivia Database)",
     "aliases": ["question2", "trivia2"]
   },
+  "rid": {
+    "response": "🧩 Riddle: Posts a random Riddle Question (Riddles API)",
+    "aliases": ["riddle"]
+  },  
   "s": {
     "response": "👥 Posts the number of subscribers or followers for this channel | Usage: !cmd subs [channel] | [channel] is optional",
     "aliases": ["subs", "subscribers", "follows", "followers"]
@@ -37,6 +41,10 @@
   "share": {
     "response": "↗ Posts a link to this live stream to share with others",
     "aliases": ["stream"]
+  },
+  "sol": {
+    "response": "💡 Riddle Answer: Posts the answer to the last Riddle Question associated with the user that requested it",
+    "aliases": ["solution", "solve"]
   },
   "t": {
     "response": "🕒 Posts the current West Coast and East Coast U.S. time",
