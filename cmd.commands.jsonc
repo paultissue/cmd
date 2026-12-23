@@ -15,11 +15,11 @@
     "aliases": ["answer2"]
   },
   "c": {
-    "response": "🤖 Posts the URL to the command reference page containing the latest commands",
+    "response": "🤖 Commands for !cmd: Posts the URL to the command reference page containing the latest commands",
     "aliases": ["cmds", "commands", "list", "docs", "help", "?"]
   },
   "j": {
-    "response": "🤡 Posts a random dad joke for the chat",
+    "response": "🤡 Joke: Posts a random dad joke for the chat",
     "aliases": ["joke", "dadjoke"]
   },
   "q": {
@@ -35,11 +35,11 @@
     "aliases": ["riddle"]
   },  
   "s": {
-    "response": "👥 Posts the number of subscribers or followers for this channel | Usage: !cmd subs [channel] | [channel] is optional",
+    "response": "👥 Subscribers/Followers: Posts the number of subscribers or followers for this channel | Usage: !cmd subs [channel] | [channel] is optional",
     "aliases": ["subs", "subscribers", "follows", "followers"]
   },
   "share": {
-    "response": "↗ Posts a link to this live stream to share with others",
+    "response": "↗️ Share this Stream: Posts a link to this live stream to share with others",
     "aliases": ["stream"]
   },
   "sol": {
@@ -47,15 +47,15 @@
     "aliases": ["solution", "solve"]
   },
   "t": {
-    "response": "🕒 Posts the current West Coast and East Coast U.S. time",
+    "response": "🕒 Current Time: Posts the current West Coast and East Coast U.S. time",
     "aliases": ["time","clock"]
   },
   "today": {
-    "response": "📅 Posts a random world historical event that occurred on this same day",
+    "response": "📅 Today in History: Posts a random world historical event that occurred on this same day",
     "aliases": ["history"]
   },
   "todeh": {
-    "response": "📅 Posts a random Canadian historical event that occurred on this same day",
+    "response": "📅 Today in Canadian History: Posts a random Canadian historical event that occurred on this same day",
     "aliases": ["cahistory"]
   },
 
