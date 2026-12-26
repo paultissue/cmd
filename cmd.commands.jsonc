@@ -1125,7 +1125,7 @@
     "aliases": ["harley"]
   },
   "hcr2": {
-    "response": "📣 Harley's Chaos Report (More) 🇺🇸 | 📺 https://rumble.com/c/HarleysChaosReport | 💬 https://facebook.com/profile.php?id=61584506457577 | 💬 https://discord.gg/pZxZGKF9S",
+    "response": "📣 Harley's Chaos Report (More) 🇺🇸 | 📺 https://kick.com/HarleyChaosRprt | 📺 https://rumble.com/c/HarleysChaosReport | 💬 https://facebook.com/profile.php?id=61584506457577",
     "aliases": ["harley2"]
   },
   "hcr$": {
@@ -1143,6 +1143,10 @@
   "hcrfb": {
     "response": "💬 Follow Harley's Chaos Report on Facebook! 🇺🇸 | 💬 https://facebook.com/profile.php?id=61584506457577",
     "aliases": ["hcrfb"]
+  },
+  "hcrk": {
+    "response": "📺 Follow Harley's Chaos Report on Kick! 🇺🇸 | 📺 https://kick.com/HarleyChaosRprt,
+    "aliases": ["hcrk"]
   },
   "hcrr": {
     "response": "📺 Follow Harley's Chaos Report on Rumble! 🇺🇸 | 📺 https://rumble.com/c/HarleysChaosReport",
