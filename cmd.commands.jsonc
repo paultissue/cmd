@@ -207,6 +207,10 @@
     "response": "🎶 Follow The Angry Oregonian on Suno! 🇺🇸 | 🎶 https://suno.com/@biggdoggsofftheporch",
     "aliases": ["angry#", "aos", "angrys", "angrymusic"]
   },
+  "ao@": {
+    "response": "✉ Email The Angry Oregonian 🇺🇸 | ✉ biggdoggsofftheporch@gmail.com",
+    "aliases": ["angry@"]
+  },
   "aok": {
     "response": "📺 Follow The Angry Oregonian on Kick! 🇺🇸 | 📺 https://kick.com/the-angry-oregonian",
     "aliases": ["angryk"]
@@ -809,6 +813,10 @@
     "response": "💸 Support Zak X on Venmo! 🇺🇸 | 💸 https://venmo.com/u/TherealZakX | Thank you!",
     "aliases": ["zxvm", "zxvm$"]
   },
+  "zx@": {
+    "response": "✉ Email Zak X 🇺🇸 | ✉ ZakXMedia@proton.me",
+    "aliases": ["zak@"]
+  },
   "zxx": {
     "response": "💬 Follow Zak X on X/Twitter! 🇺🇸 | 💬 https://x.com/GDaddyzs",
     "aliases": ["zxx"]
@@ -1318,6 +1326,11 @@
   "ccyt": {
     "response": "📺 Subscribe to Conspiracookie on YouTube! 🇺🇸 | 📺 https://youtube.com/@ConspiraCookie",
     "aliases": ["ccyt"]
+  },
+
+  "ch@": {
+    "response": "✉ Email Cam Higby 🇺🇸 | ✉ Dcbhigbyy@gmail.com",
+    "aliases": ["cam@"]
   },
 
   "chad": {
