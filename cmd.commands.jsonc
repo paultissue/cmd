@@ -554,6 +554,10 @@
     "response": "💸 Support MDGgamin (Jonah) on CashApp! 🇺🇸 | 💸 https://cash.app/MDGgamin | Thank you!",
     "aliases": ["mdgca", "mdggaminca$", "mdggaminca"]
   },
+  "mdgk": {
+    "response": "📺 Follow MDGgamin (Jonah) on Kick! 🇺🇸 | 📺 https://kick.com/mdggamin",
+    "aliases": ["mdggamink", "mdgkick"]
+  },
   "mdgpp$": {
     "response": "💸 Support MDGgamin (Jonah) on PayPal! 🇺🇸 | 💸 https://paypal.me/MDGgamin | Thank you!",
     "aliases": ["mdgpp", "mdgpp$"]
@@ -628,6 +632,10 @@
   "paca$": {
     "response": "💸 Support Portland Andy on CashApp! 🇺🇸 | 💸 https://cash.app/PortlandAndy | Thank you!",
     "aliases": ["paca", "andyca$", "andyca"]
+  },
+  "pak": {
+    "response": "📺 Follow Portland Andy on Kick! 🇺🇸 | 📺 https://kick.com/portlandandy",
+    "aliases": ["andyk", "portlandandyk"]
   },
   "palt": {
     "response": "🔗 Portland Andy on Linktr.ee! 🇺🇸 | 🔗 https://linktr.ee/portlandandy",
