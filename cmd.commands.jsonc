@@ -359,6 +359,10 @@
     "response": "📺 Follow Danny Rebel on Kick! 🇺🇸 | 📺 https://kick.com/DannyRebel33",
     "aliases": ["dannyk", "DannyRebelk"]
   },
+  "drt": {
+    "response": "📺 Follow Danny Rebel on Twitch! 🇺🇸 | 📺 https://twitch.tv/dannyrebel333",
+    "aliases": ["dannyt", "dannyrebelt"]
+  },
   "drx": {
     "response": "💬 Follow Danny Rebel on X/Twitter! 🇺🇸 | 💬 https://x.com/DannyRebel333",
     "aliases": ["dannyx", "DannyRebelx"]
@@ -640,6 +644,10 @@
   "palt": {
     "response": "🔗 Portland Andy on Linktr.ee! 🇺🇸 | 🔗 https://linktr.ee/portlandandy",
     "aliases": ["palt"]
+  },
+  "pat": {
+    "response": "📺 Follow Portland Andy on Twitch! 🇺🇸 | 📺 https://twitch.tv/portlandandyirl",
+    "aliases": ["andyt", "portlandandyt"]
   },
   "pax": {
     "response": "💬 Follow Portland Andy on X/Twitter! 🇺🇸 | 💬 https://x.com/ThePortlandAndy",
