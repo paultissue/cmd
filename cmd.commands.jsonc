@@ -212,7 +212,7 @@
     "aliases": ["angryk"]
   },
   "aox": {
-    "response": "📺 Follow The Angry Oregonian on X/Twitter! 🇺🇸 | 📺  https://x.com/AOregonian",
+    "response": "📺 Follow The Angry Oregonian on X/Twitter! 🇺🇸 | 📺 https://x.com/AOregonian",
     "aliases": ["angryx"]
   },
   "aoyt": {
@@ -1355,16 +1355,16 @@
     "aliases": ["docg"]
   },
   "dg2": {
-    "response": "📣 DocG's Channels (More) 🇺🇸 | 📺 https://youtube.com/@DOC-G-GRAFFS-RUSTIK-ODDITIES | 📺  https://youtube.com/@DOCG-CHUDPATROL-APPALACHIANDIV",
+    "response": "📣 DocG's Channels (More) 🇺🇸 | 📺 https://youtube.com/@DOC-G-GRAFFS-RUSTIK-ODDITIES | 📺 https://youtube.com/@DOCG-CHUDPATROL-APPALACHIANDIV",
     "aliases": ["docg2", "dg2"]
   },
   "dg$": {
     "response": "🛒 Support Graff's Rustik Oddities (DocG) 🇺🇸 | 🛒 Art & Crafts/Gifts: https://etsy.com/shop/GRAFFSRUSTIKODDITIES | 🛒 Apparel: https://doc-rey-shop.fourthwall.com | ✉ admin@graffsrustikoddities.com",
     "aliases": ["docg$"]
   },
-  "dgyt": {
+  "dg@": {
     "response": "✉ Email Graff's Rustik Oddities (DocG) 🇺🇸 | ✉ admin@graffsrustikoddities.com",
-    "aliases": ["docgyt"]
+    "aliases": ["docg@"]
   },
 
   "gs": {
