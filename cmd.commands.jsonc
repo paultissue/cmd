@@ -193,7 +193,7 @@
   },
   "aogsg$": {
     "response": "🤲 Support The Angry Oregonian and LadyA with GiveSendGo! 🇺🇸 | 🤲 https://www.givesendgo.com/help-a-proud-family-through-two-medical- | Thank you!",
-    "aliases": ["aogsg", "angrygsg$", "ao2$"]
+    "aliases": ["aogsg", "angrygsg$"]
   },
   "aovm$": {
     "response": "💸 Support The Angry Oregonian on Venmo! 🇺🇸 | 💸 https://venmo.com/u/TheAngryOregonian | Thank you!",
@@ -216,7 +216,7 @@
     "aliases": ["angryk"]
   },
   "aox": {
-    "response": "📺 Follow The Angry Oregonian on X/Twitter! 🇺🇸 | 📺 https://x.com/AOregonian",
+    "response": "💬 Follow The Angry Oregonian on X/Twitter! 🇺🇸 | 💬 https://x.com/AOregonian",
     "aliases": ["angryx"]
   },
   "aoyt": {
@@ -253,6 +253,10 @@
     "response": "📣 Cam Higby (More) 🇺🇸 | 💬 https://discord.com/invite/SFWeTuhBD4 | ✉ Dcbhigbyy@gmail.com",
     "aliases": ["cam3", "higby3", "camhigby3"]
   },
+  "ch@": {
+    "response": "✉ Email Cam Higby 🇺🇸 | ✉ Dcbhigbyy@gmail.com",
+    "aliases": ["cam@"]
+  },
   "chfb": {
     "response": "💬 Follow Cam Higby on Facebook! 🇺🇸 | 💬 https://facebook.com/cameron.higby",
     "aliases": ["chfb"]
@@ -272,7 +276,7 @@
 
   "cs": {
     "response": "📢 Chris Sims 🇺🇸 | 📺 https://youtube.com/@ChrisxSims | 💬 https://x.com/ChrisxSims | 💸 https://cash.app/ChrisxSims",
-    "aliases": ["chris", "chrissims", "chrisxsims", "csyt"]
+    "aliases": ["chris", "chrissims", "chrisxsims"]
   },
   "cs2": {
     "response": "📣 Chris Sims (More) 🇺🇸 | 📺 https://kick.com/ChrisxSims | 💬 https://instagram.com/ChrisxSims1 | 💸 https://venmo.com/u/ChrisxSims",
@@ -300,7 +304,7 @@
   },
   "csk": {
     "response": "📺 Follow Chris Sims on Kick! 🇺🇸 | 📺 https://kick.com/ChrisxSims",
-    "aliases": ["chrisk", "chriimsk", "chrisxsimsk"]
+    "aliases": ["chrisk", "chrissimsk", "chrisxsimsk"]
   },
   "csx": {
     "response": "💬 Follow Chris Sims on X/Twitter! 🇺🇸 | 💬 https://x.com/ChrisxSims",
@@ -321,7 +325,7 @@
   },
   "dr$": {
     "response": "💸 Support Danny Rebel! 🇺🇸 | 💸 https://cash.app/orangetabby420 | 💸 https://venmo.com/u/DannyRebel33 | 🛒 https://amazon.com/hz/wishlist/ls/2GEQYGRGRUWQM | Thank you!",
-    "aliases": ["danny$", "DannyRebel$", "dryt"]
+    "aliases": ["danny$", "DannyRebel$"]
   },
   "drca$": {
     "response": "💸 Support Danny Rebel on CashApp! 🇺🇸 | 💸 https://cash.app/orangetabby420 | Thank you!",
@@ -445,11 +449,11 @@
 
   "ir": {
     "response": "📢 Marissa Meshell 🇺🇸 | 📺 https://youtube.com/@Irock0788 | 💬 https://x.com/Irock175 | 💸 https://cash.app/irock777 | 🛒 https://amazon.com/hz/wishlist/ls/2ZX70T9QHAQZ1",
-    "aliases": ["irock", "mm", "marissa", "marissameshell", "ir2", "iryt", "irx"]
+    "aliases": ["irock", "mm", "marissa", "marissameshell", "ir2"]
   },
   "ir$": {
     "response": "💸 Support Marissa Meshell 🇺🇸 | 💸 https://cash.app/irock777 | 🛒 https://amazon.com/hz/wishlist/ls/2ZX70T9QHAQZ1 | Thank you!",
-    "aliases": ["irock$", "mm$", "marissa$", "marissameshell$", "irca", "irwl"]
+    "aliases": ["irock$", "mm$", "marissa$", "marissameshell$"]
   },
   "irca$": {
     "response": "💸 Support Marissa Meshell on CashApp! 🇺🇸 | 💸 https://cash.app/irock777 | Thank you!",
@@ -510,7 +514,7 @@
   },
   "mblt": {
     "response": "🔗 Mr. Bill on Linktr.ee! 🇺🇸 | 🔗 https://linktr.ee/OnlyaMrBill",
-    "aliases": ["billt", "mrbilllt"]
+    "aliases": ["billlt", "mrbilllt"]
   },
   "mbr": {
     "response": "📺 Follow Mr. Bill on Rumble! 🇺🇸 | 📺 https://rumble.com/user/OnlyaMrBill",
@@ -715,7 +719,7 @@
   },
   "rt$": {
     "response": "💸 Support rawtactix (Josh) 🇺🇸 | 💸 https://cash.app/irock777 | 🛒 https://amazon.com/hz/wishlist/ls/2ZX70T9QHAQZ1 | Thank you!",
-    "aliases": ["tix$", "rawtactix$", "joshmeshell$", "josh$", "rtca", "rtwl"]
+    "aliases": ["tix$", "rawtactix$", "joshmeshell$", "josh$"]
   },
   "rtca$": {
     "response": "💸 Support rawtactix (Josh) on CashApp! 🇺🇸 | 💸 https://cash.app/irock777 | Thank you!",
@@ -790,7 +794,7 @@
   },
   "tbpp$": {
     "response": "💸 Support Tommy Boi on PayPal! 🇺🇸 | 💸 https://paypal.me/tommyboifreedom31 | Thank you!",
-    "aliases": ["tbpp", "tbpp$"]
+    "aliases": ["tbpp"]
   },
   "tbk": {
     "response": "📺 Follow Tommy Boi on Kick! 🇺🇸 | 📺 https://kick.com/tommytv420",
@@ -823,7 +827,7 @@
   },
   "zxpp$": {
     "response": "💸 Support Zak X on PayPal! 🇺🇸 | 💸 https://paypal.me/thezakx | Thank you!",
-    "aliases": ["zxpp", "zxpp$"]
+    "aliases": ["zxpp"]
   },
   "zxvm$": {
     "response": "💸 Support Zak X on Venmo! 🇺🇸 | 💸 https://venmo.com/u/TherealZakX | Thank you!",
@@ -1348,11 +1352,6 @@
     "aliases": ["ccyt"]
   },
 
-  "ch@": {
-    "response": "✉ Email Cam Higby 🇺🇸 | ✉ Dcbhigbyy@gmail.com",
-    "aliases": ["cam@"]
-  },
-
   "chad": {
     "response": "📢 Chad Canton 🇺🇸 | 💬 https://x.com/ImFiredUp2 | 🔗 https://linktr.ee/ImFiredUp",
     "aliases": ["canton", "chadcanton"]
@@ -1389,7 +1388,7 @@
   },
   "dg2": {
     "response": "📣 DocG's Channels (More) 🇺🇸 | 📺 https://youtube.com/@DOC-G-GRAFFS-RUSTIK-ODDITIES | 📺 https://youtube.com/@DOCG-CHUDPATROL-APPALACHIANDIV",
-    "aliases": ["docg2", "dg2"]
+    "aliases": ["docg2"]
   },
   "dg$": {
     "response": "🛒 Support Graff's Rustik Oddities (DocG) 🇺🇸 | 🛒 Art & Crafts/Gifts: https://etsy.com/shop/GRAFFSRUSTIKODDITIES | 🛒 Apparel: https://doc-rey-shop.fourthwall.com | ✉ admin@graffsrustikoddities.com",
