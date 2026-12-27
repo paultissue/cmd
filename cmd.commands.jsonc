@@ -432,11 +432,11 @@
   },
   "iqwl$": {
     "response": "🛒 Support Lady Patriot / Ice Queen on Amazon Wishlist! 🇺🇸 | 🛒 https://amazon.com/hz/wishlist/ls/3BXP5VX9AZPQC | Thank you!",
-    "aliases": ["iqwl", "iqwl$"]
+    "aliases": ["iqwl"]
   },
   "iq#": {
     "response": "🎶 Follow Lady Patriot / Ice Queen on Suno! 🇺🇸 | 🎶 https://suno.com/@boldfaders0961",
-    "aliases": ["iq#", "iqs"]
+    "aliases": ["iqs"]
   },
   "iqx": {
     "response": "💬 Follow Lady Patriot / Ice Queen on X/Twitter! 🇺🇸 | 💬 https://x.com/IceQueenzwm",
@@ -490,11 +490,11 @@
   },
   "mbpp$": {
     "response": "💸 Support Mr. Bill on PayPal! 🇺🇸 | 💸 https://paypal.me/OnlyaMrBill | Thank you!",
-    "aliases": ["mbpp", "mbpp$"]
+    "aliases": ["mbpp"]
   },
   "mbvm$": {
     "response": "💸 Support Mr. Bill on Venmo! 🇺🇸 | 💸 https://venmo.com/u/OnlyaMrBill | Thank you!",
-    "aliases": ["mbvm", "mbvm$"]
+    "aliases": ["mbvm"]
   },
   "mb#": {
     "response": "🎶 Follow Mr. Bill on Suno! 🇺🇸 | 🎶 https://suno.com/@OnlyaMrBill",
@@ -530,7 +530,7 @@
   },
   "mbyt": {
     "response": "📺 Subscribe to Mr. Bill on YouTube! 🇺🇸 | 📺 https://youtube.com/@OnlyaMrBill",
-    "aliases": ["mbyt", "billyt", "mrbillyt"]
+    "aliases": ["billyt", "mrbillyt"]
   },
 
   "mbm": {
@@ -568,7 +568,7 @@
   },
   "mdgpp$": {
     "response": "💸 Support MDGgamin (Jonah) on PayPal! 🇺🇸 | 💸 https://paypal.me/MDGgamin | Thank you!",
-    "aliases": ["mdgpp", "mdgpp$"]
+    "aliases": ["mdgpp"]
   },
   "mdgr": {
     "response": "📺 Follow MDGgamin (Jonah) on Rumble! 🇺🇸 | 📺 https://rumble.com/MDGgamin",
@@ -601,7 +601,7 @@
   },
   "nowl$": {
     "response": "🛒 Support Nico Oregon on Amazon Wishlist! 🇺🇸 | 🛒 https://amazon.com/hz/wishlist/ls/2A3X4IAQ71LF6 | Thank you!",
-    "aliases": ["nowl", "nowl$"]
+    "aliases": ["nowl"]
   },
   "nox": {
     "response": "💬 Follow Nico Oregon on X/Twitter! 🇺🇸 | 💬 https://x.com/nicooregon",
@@ -831,7 +831,7 @@
   },
   "zxvm$": {
     "response": "💸 Support Zak X on Venmo! 🇺🇸 | 💸 https://venmo.com/u/TherealZakX | Thank you!",
-    "aliases": ["zxvm", "zxvm$"]
+    "aliases": ["zxvm"]
   },
   "zx@": {
     "response": "✉ Email Zak X 🇺🇸 | ✉ ZakXMedia@proton.me",
@@ -1158,7 +1158,7 @@
   },
   "hcrpp$": {
     "response": "💸 Support Harley's Chaos Report on PayPal! 🇺🇸 | 💸 https://paypal.me/HarleyChaosRpt | Thank you!",
-    "aliases": ["hcrpp", "hcrpp$"]
+    "aliases": ["hcrpp"]
   },
   "hcrfb": {
     "response": "💬 Follow Harley's Chaos Report on Facebook! 🇺🇸 | 💬 https://facebook.com/profile.php?id=61584506457577",
@@ -1203,7 +1203,7 @@
   },
   "htpp$": {
     "response": "💸 Support Our World Live - Hoot Troop 🦉 on PayPal! 🇺🇸 | 💸 https://paypal.com/biz/profile/hoottroop | Thank you!",
-    "aliases": ["htpp", "htpp$"]
+    "aliases": ["htpp"]
   },
   "htbc": {
     "response": "📺 Follow Our World Live - Hoot Troop 🦉 on BitChute! 🇺🇸 | 📺 https://bitchute.com/ourworldlive",
@@ -1240,11 +1240,11 @@
   },
   "ucpp$": {
     "response": "💸 Support Unscripted Chronicles (PJ) on PayPal! 🇺🇸 | 💸 https://paypal.me/pjg713 | Thank you!",
-    "aliases": ["ucpp", "ucpp$"]
+    "aliases": ["ucpp"]
   },
   "ucwl$": {
     "response": "🛒 Support Unscripted Chronicles (PJ) on Amazon Wishlist! 🇺🇸 | 🛒 https://amazon.com/registries/gl/guest-view/19UYGN5F55FIW | Thank you!",
-    "aliases": ["ucwl", "ucwl$"]
+    "aliases": ["ucwl"]
   },
   "ucfb": {
     "response": "💬 Follow Unscripted Chronicles (PJ) on Facebook! 🇺🇸 | 💬 https://facebook.com/Pjsjourney2change",
@@ -1443,7 +1443,7 @@
   },
   "jjpp$": {
     "response": "💸 Support Jeannie / Nothing to see here! on PayPal! 🇨🇦 | 💸 https://paypal.me/jakeandjeannie | Thank you!",
-    "aliases": ["jjpp", "jjpp$"]
+    "aliases": ["jjpp"]
   },
   "jjx": {
     "response": "💬 Follow Jeannie / Nothing to see here! on X/Twitter! 🇨🇦 | 💬 https://x.com/Jeannies532115",
