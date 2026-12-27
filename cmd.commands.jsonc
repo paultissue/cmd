@@ -461,7 +461,7 @@
   },
   "irwl$": {
     "response": "🛒 Support Marissa Meshell on Amazon Wishlist! 🇺🇸 | 🛒 https://amazon.com/hz/wishlist/ls/2ZX70T9QHAQZ1 | Thank you!",
-    "aliases": ["irwl", "irwl$"]
+    "aliases": ["irwl"]
   },
   "irx": {
     "response": "💬 Follow Marissa Meshell on X/Twitter! 🇺🇸 | 💬 https://x.com/Irock175",
@@ -723,11 +723,11 @@
   },
   "rtca$": {
     "response": "💸 Support rawtactix (Josh) on CashApp! 🇺🇸 | 💸 https://cash.app/irock777 | Thank you!",
-    "aliases": ["rtca", "tixca$", "tixca"]
+    "aliases": ["tixca$", "tixca"]
   },
   "rtwl$": {
     "response": "🛒 Support rawtactix (Josh) on Amazon Wishlist! 🇺🇸 | 🛒 https://amazon.com/hz/wishlist/ls/2ZX70T9QHAQZ1 | Thank you!",
-    "aliases": ["rtwl", "rtwl$"]
+    "aliases": ["rtwl"]
   },
   "rtx": {
     "response": "💬 Follow rawtactix (Josh) on X/Twitter! 🇺🇸 | 💬 https://x.com/JoshMeshell",
