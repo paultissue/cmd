@@ -262,7 +262,7 @@
     "aliases": ["chfb"]
   },
   "chig": {
-    "response": "💬 Follow Cam Higby on Instagram! 🇺🇸 | 💬 https://instagram.com/camhigby",
+    "response": "📸 Follow Cam Higby on Instagram! 🇺🇸 | 📸 https://instagram.com/camhigby",
     "aliases": ["chig"]
   },
   "chx": {
@@ -279,7 +279,7 @@
     "aliases": ["chris", "chrissims", "chrisxsims"]
   },
   "cs2": {
-    "response": "📣 Chris Sims (More) 🇺🇸 | 📺 https://kick.com/ChrisxSims | 💬 https://instagram.com/ChrisxSims1 | 💸 https://venmo.com/u/ChrisxSims",
+    "response": "📣 Chris Sims (More) 🇺🇸 | 📺 https://kick.com/ChrisxSims | 📸 https://instagram.com/ChrisxSims1 | 💸 https://venmo.com/u/ChrisxSims",
     "aliases": ["chris2", "chrissims2", "chrisxsims2"]
   },
   "cs$": {
@@ -299,7 +299,7 @@
     "aliases": ["cswl", "chriswl", "chriswl$", "chrissimswl$", "chrisxsimswl$"]
   },
   "csig": {
-    "response": "💬 Follow Chris Sims on Instagram! 🇺🇸 | 💬 https://instagram.com/ChrisxSims1",
+    "response": "📸 Follow Chris Sims on Instagram! 🇺🇸 | 📸 https://instagram.com/ChrisxSims1",
     "aliases": ["csig"]
   },
   "csk": {
@@ -320,7 +320,7 @@
     "aliases": ["danny", "DannyRebel"]
   },
   "dr2": {
-    "response": "📣 Danny Rebel (More) 🇺🇸 | 📺 https://kick.com/DannyRebel33 | 💬 https://instagram.com/DannyRebel_33 | 💬 https://facebook.com/danny.rebel.77 | 🎶 https://suno.com/@DannyRebel",
+    "response": "📣 Danny Rebel (More) 🇺🇸 | 📺 https://kick.com/DannyRebel33 | 📸 https://instagram.com/DannyRebel_33 | 💬 https://facebook.com/danny.rebel.77 | 🎶 https://suno.com/@DannyRebel",
     "aliases": ["danny2", "DannyRebel2"]
   },
   "dr$": {
@@ -356,7 +356,7 @@
     "aliases": ["drfb"]
   },
   "drig": {
-    "response": "💬 Follow Danny Rebel on Instagram! 🇺🇸 | 💬 https://instagram.com/DannyRebel_33",
+    "response": "📸 Follow Danny Rebel on Instagram! 🇺🇸 | 📸 https://instagram.com/DannyRebel_33",
     "aliases": ["drig"]
   },
   "drk": {
@@ -477,7 +477,7 @@
     "aliases": ["bill", "mrbill"]
   },
   "mb2": {
-    "response": "📣 Mr. Bill (More) 🇺🇸 | 📺 https://kick.com/OnlyaMrBill | 💬 https://facebook.com/profile.php?id=61561551778527 | 💬 https://instagram.com/MrBill4Freedom",
+    "response": "📣 Mr. Bill (More) 🇺🇸 | 📺 https://kick.com/OnlyaMrBill | 💬 https://facebook.com/profile.php?id=61561551778527 | 📸 https://instagram.com/MrBill4Freedom",
     "aliases": ["bill2", "mrbill2"]
   },
   "mb$": {
@@ -505,7 +505,7 @@
     "aliases": ["billfb", "mrbillfb"]
   },
   "mbig": {
-    "response": "💬 Follow Mr. Bill on Instagram! 🇺🇸 | 💬 https://instagram.com/MrBill4Freedom",
+    "response": "📸 Follow Mr. Bill on Instagram! 🇺🇸 | 📸 https://instagram.com/MrBill4Freedom",
     "aliases": ["billig", "mrbillig"]
   },
   "mbk": {
@@ -617,8 +617,12 @@
     "aliases": ["nottina", "kotex", "not"]
   },
   "ntk2": {
-    "response": "📣 NTK Reports (More) 🇺🇸 | 📺 https://youtube.com/@RedWireReports | 📺 https://youtube.com/@BugOutCabin | 📺 https://youtube.com/@PNWBikeTrails",
+    "response": "📣 NTK Reports (More) 🇺🇸 | 📺 https://youtube.com/@RedWireReports | 📺 https://youtube.com/@BugOutCabin | 📺 https://youtube.com/@PNWBikeTrails | 📸 https://instagram.com/ntkreports",
     "aliases": ["nottina2", "kotex2", "not2"]
+  },
+  "ntkig": {
+    "response": "📸 Follow NTK Reports on Instagram! 🇺🇸 | 📸 https://instagram.com/ntkreports",
+    "aliases": ["ntkig"]
   },
   "ntklt": {
     "response": "🔗 NTK Reports on Linktr.ee! 🇺🇸 | 🔗 https://linktr.ee/ntkreports",
@@ -955,11 +959,11 @@
   },
 
   "ns": {
-    "response": "📢 Nick Shirley 🇺🇸 | 📺 https://youtube.com/@NickShirley | 💬 https://instagram.com/nickshirley | 💸 https://officialnickshirley.us",
+    "response": "📢 Nick Shirley 🇺🇸 | 📺 https://youtube.com/@NickShirley | 📸 https://instagram.com/nickshirley | 💸 https://officialnickshirley.us",
     "aliases": ["nick", "shirley", "nickshirley", "ns$"]
   },
   "nsig": {
-    "response": "💬 Follow Nick Shirley on Instagram! 🇺🇸 | 💬 https://instagram.com/nickshirley",
+    "response": "📸 Follow Nick Shirley on Instagram! 🇺🇸 | 📸 https://instagram.com/nickshirley",
     "aliases": ["nsig"]
   },
   "nsyt": {
@@ -968,11 +972,11 @@
   },
 
   "pb": {
-    "response": "📢 PolitiBrawl Streetcast 🇺🇸 | 📺 https://youtube.com/@PolitiBrawlStreetcast | 💬 https://instagram.com/PolitiBrawlStreetcast | 🛒 https://politibrawlshop.com",
+    "response": "📢 PolitiBrawl Streetcast 🇺🇸 | 📺 https://youtube.com/@PolitiBrawlStreetcast | 📸 https://instagram.com/PolitiBrawlStreetcast | 🛒 https://politibrawlshop.com",
     "aliases": ["pbs", "politibrawl", "brawl", "pb2", "pb$"]
   },
   "pbig": {
-    "response": "💬 Follow PolitiBrawl Streetcast on Instagram! 🇺🇸 | 💬 https://instagram.com/PolitiBrawlStreetcast",
+    "response": "📸 Follow PolitiBrawl Streetcast on Instagram! 🇺🇸 | 📸 https://instagram.com/PolitiBrawlStreetcast",
     "aliases": ["pbig"]
   },
   "pbyt": {
@@ -1336,7 +1340,7 @@
     "aliases": ["cookie", "conspiracookie", "cc$"]
   },
   "cc2": {
-    "response": "📣 Conspiracookie (More) 🇺🇸 | 🔗 https://conspiracookie.com | 💬 https://facebook.com/conspiracookie | 💬 https://instagram.com/conspiracookie | 💬 https://tiktok.com/@conspiracookie",
+    "response": "📣 Conspiracookie (More) 🇺🇸 | 🔗 https://conspiracookie.com | 💬 https://facebook.com/conspiracookie | 📸 https://instagram.com/conspiracookie | 💬 https://tiktok.com/@conspiracookie",
     "aliases": ["cookie2", "conspiracookie2"]
   },
   "ccfb": {
@@ -1344,7 +1348,7 @@
     "aliases": ["ccfb"]
   },
   "ccig": {
-    "response": "💬 Follow Conspiracookie on Instagram! 🇺🇸 | 💬 https://instagram.com/conspiracookie",
+    "response": "📸 Follow Conspiracookie on Instagram! 🇺🇸 | 📸 https://instagram.com/conspiracookie",
     "aliases": ["ccig"]
   },
   "ccx": {
