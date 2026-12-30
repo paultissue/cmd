@@ -1466,7 +1466,7 @@
     "response": "📺 Subscribe to Jeannie / Nothing to see here! on YouTube! 🇨🇦 | 📺 https://youtube.com/@jeannie24",
     "aliases": ["jjyt"]
   },
-  
+
   "jr": {
     "response": "📢 JustRyan710 🇺🇸 | 📺 https://rumble.com/user/JustRyan710 | 𝕏 https://x.com/JustRyan710",
     "aliases": ["ryan", "justryan"]
@@ -1512,7 +1512,7 @@
   },
   "ll$": {
     "response": "💸 Support Laura Loves America on CashApp! 🇺🇸 | 💸 https://cash.app/LauraLovesAmerica | Thank you!",
-    "aliases": ["llca$", "llca", "lauraca$", "lauraca","ll$", "laura$"]
+    "aliases": ["laura$", "llca$", "llca", "lauraca$", "lauraca"]
   },
   "llk": {
     "response": "📺 Follow Laura Loves America on Kick! 🇺🇸 | 📺 https://kick.com/LauraLovesAmerica84",
@@ -1520,11 +1520,11 @@
   },
   "llx": {
     "response": "𝕏 Follow Laura Loves America on X/Twitter! 🇺🇸 | 𝕏 https://x.com/lpraye14",
-    "aliases": ["llx"]
+    "aliases": ["laurax"]
   },
   "llyt": {
     "response": "📺 Subscribe to Laura Loves America on YouTube! 🇺🇸 | 📺 https://youtube.com/@LauraLovesAmerica84",
-    "aliases": ["llyt"]
+    "aliases": ["laurayt"]
   },
 
   "pp": {
