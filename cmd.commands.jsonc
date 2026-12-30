@@ -16,7 +16,7 @@
   },
   "c": {
     "response": "🤖 Commands for !cmd: Posts the URL to the command reference page containing the latest commands",
-    "aliases": ["cmds", "commands", "list", "docs", "help", "?"]
+    "aliases": ["commands", "list", "docs", "help", "?"]
   },
   "j": {
     "response": "🤡 Joke: Posts a random dad joke for the chat",
