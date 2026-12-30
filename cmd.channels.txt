@@ -12,9 +12,11 @@
 
 // Kick Channels
 @PaulTissue
+@OnlyaMrBill
 
 // Twitch Channels
 @PaulTissue
+@OnlyaMrBill
 
 // Miscellaneous Channels
 @ChatCmd
