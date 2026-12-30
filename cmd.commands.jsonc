@@ -118,10 +118,6 @@
     "response": "⚠️ To keep the conversation readable, please refrain from repetitive posts, excessive capitalization, and emoji spam. Failure to follow these guidelines may lead to chat privileges being revoked.",
     "aliases": ["spam"]
   },
-  "st": {
-    "response": "✅ Status check verified: You are authorized!",
-    "aliases": ["status", "verify", "access"]
-  },
   "sub": {
     "response": "ℹ️ Support this channel! 🇺🇸 Press Thumbs Up 👍, Subscribe 🔔, Set Notifications to All 🔔, and Super Chat 💵 | Thank you!",
     "aliases": ["subscribe", "support"]
