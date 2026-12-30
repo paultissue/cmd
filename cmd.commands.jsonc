@@ -1507,12 +1507,16 @@
   },
 
   "ll": {
-    "response": "📢 Laura Loves America 🇺🇸 | 📺 https://youtube.com/@LauraLovesAmerica84 | 𝕏 https://x.com/lpraye14 | 💸 https://cash.app/LauraLovesAmerica",
+    "response": "📢 Laura Loves America 🇺🇸 | 📺 https://youtube.com/@LauraLovesAmerica84 | 📺 https://kick.com/LauraLovesAmerica84 | 𝕏 https://x.com/lpraye14 | 💸 https://cash.app/LauraLovesAmerica",
     "aliases": ["laura"]
   },
   "ll$": {
     "response": "💸 Support Laura Loves America on CashApp! 🇺🇸 | 💸 https://cash.app/LauraLovesAmerica | Thank you!",
     "aliases": ["llca$", "llca", "lauraca$", "lauraca","ll$", "laura$"]
+  },
+  "llk": {
+    "response": "📺 Follow Laura Loves America on Kick! 🇺🇸 | 📺 https://kick.com/LauraLovesAmerica84",
+    "aliases": ["laurak"]
   },
   "llx": {
     "response": "𝕏 Follow Laura Loves America on X/Twitter! 🇺🇸 | 𝕏 https://x.com/lpraye14",
