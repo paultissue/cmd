@@ -1134,6 +1134,11 @@
     "aliases": ["sgyt"]
   },
 
+  "st": {
+    "response": "📢 Sweeenie's Take / Joe Sweeny 🇺🇸 | 📺 https://youtube.com/@sweeeniestake | 𝕏 https://x.com/sweeenie | 📸 https://instagram.com/Sweeenie | 🛒 https://keychain.club/sweeenie",
+    "aliases": ["sweeenie", "sweeny"]
+  },
+
   "yb": {
     "response": "📢 Young Bob 🇬🇧 | 📺 https://youtube.com/@YoungBobRB | 𝕏 https://x.com/YoungBobRB | 🔗 https://projectbritannia.org",
     "aliases": ["bob", "young", "youngbob"]
