@@ -11,6 +11,8 @@
 
 // YouTube Users - Other
 
-// Kick Users
+// Kick Users - Streamers
+@OnlyaMrBill
 
-// Twitch Users
+// Twitch Users - Streamers
+@OnlyaMrBill
