@@ -955,13 +955,17 @@
   },
 
   "ns": {
-    "response": "📢 Nick Shirley 🇺🇸 | 📺 https://youtube.com/@NickShirley | 📸 https://instagram.com/nickshirley | 💸 https://officialnickshirley.us",
-    "aliases": ["nick", "shirley", "nickshirley", "ns$"]
+    "response": "📢 Nick Shirley 🇺🇸 | 📺 https://youtube.com/@NickShirley | 𝕏 https://x.com/nickshirleyy | 📸 https://instagram.com/nickshirley | 💸 https://officialnickshirley.us",
+    "aliases": ["nick", "shirley", "nickshirley", "nsig", "ns$"]
   },
   "nsig": {
     "response": "📸 Follow Nick Shirley on Instagram! 🇺🇸 | 📸 https://instagram.com/nickshirley",
     "aliases": ["nsig"]
   },
+  "nsx": {
+    "response": "𝕏 Follow Nick Shirley on X/Twitter! 🇺🇸 | 𝕏 https://x.com/nickshirleyy",
+    "aliases": ["pex"]
+  },  
   "nsyt": {
     "response": "📺 Subscribe to Nick Shirley on YouTube! 🇺🇸 | 📺 https://youtube.com/@NickShirley",
     "aliases": ["nsyt"]
