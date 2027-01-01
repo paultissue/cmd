@@ -1058,27 +1058,6 @@
     "aliases": ["ddyt"]
   },
 
-  "ds": {
-    "response": "📢 David Stahr TV 🇺🇸 | 📺 https://youtube.com/@DavidStahrTV | 𝕏 https://x.com/davidstahrtv | 📺 https://rumble.com/c/DavidStahr | 📺 https://twitch.tv/davidstahrtv",
-    "aliases": ["kly", "david", "stahr", "davidstahr"]
-  },
-  "dsr": {
-    "response": "📺 Follow David Stahr TV on Rumble! 🇺🇸 | 📺 https://rumble.com/c/DavidStahr",
-    "aliases": ["dsr"]
-  },
-  "dst": {
-    "response": "📺 Follow David Stahr TV on Twitch! 🇺🇸 | 📺 https://twitch.tv/davidstahrtv",
-    "aliases": ["dst"]
-  },
-  "dsx": {
-    "response": "𝕏 Follow David Stahr TV on X/Twitter! 🇺🇸 | 𝕏 https://x.com/davidstahrtv",
-    "aliases": ["dsx"]
-  },
-  "dsyt": {
-    "response": "📺 Subscribe to David Stahr TV on YouTube! 🇺🇸 | 📺 https://youtube.com/@DavidStahrTV",
-    "aliases": ["dsyt"]
-  },
-
   "gd": {
     "response": "📢 The Guyer Show 🇺🇸 | 📺 https://youtube.com/@THEGUYERSHOW | 𝕏 https://x.com/THEGUYERSHOW | 💸 https://cash.app/GUYERDIGITAL | 💸 https://venmo.com/u/GuyerDigital",
     "aliases": ["guyer"]
@@ -1102,6 +1081,27 @@
   "gdyt": {
     "response": "📺 Subscribe to The Guyer Show on YouTube! 🇺🇸 | 📺 https://youtube.com/@THEGUYERSHOW",
     "aliases": ["gdyt"]
+  },
+
+  "kly": {
+    "response": "📢 Klymatix TV / David Stahr TV 🇺🇸 | 📺 https://youtube.com/@KlymatixTV | 𝕏 https://x.com/KlymatixTV | 📺 https://rumble.com/c/DavidStahr | 📺 https://twitch.tv/davidstahrtv",
+    "aliases": ["klymatix", "klymatixty", "ds", "david", "stahr", "davidstahr"]
+  },
+  "klyr": {
+    "response": "📺 Follow Klymatix TV / David Stahr TV on Rumble! 🇺🇸 | 📺 https://rumble.com/c/DavidStahr",
+    "aliases": ["dsr"]
+  },
+  "klyt": {
+    "response": "📺 Follow Klymatix TV / David Stahr TV on Twitch! 🇺🇸 | 📺 https://twitch.tv/davidstahrtv",
+    "aliases": ["dst"]
+  },
+  "klyx": {
+    "response": "𝕏 Follow Klymatix TV / David Stahr TV on X/Twitter! 🇺🇸 | 𝕏 https://x.com/KlymatixTV",
+    "aliases": ["dsx"]
+  },
+  "klyyt": {
+    "response": "📺 Subscribe to Klymatix TV / David Stahr TV on YouTube! 🇺🇸 | 📺 https://youtube.com/@KlymatixTV",
+    "aliases": ["dsyt"]
   },
 
   "ot": {
