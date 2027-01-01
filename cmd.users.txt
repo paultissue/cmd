@@ -1,6 +1,5 @@
 // YouTube Users - Streamers
 @PaulTissue
-@PaulTissue2
 @Hoot_Troop
 @Unscripted-1437
 @RawTactixIRL
@@ -11,6 +10,7 @@
 @ScubaSteve026
 
 // YouTube Users - Other
+@PaulTissue2
 
 // Kick Users - Streamers
 @OnlyaMrBill
