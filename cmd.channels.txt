@@ -12,11 +12,9 @@
 @TheAngryOregonian1776
 
 // Kick Channels - KickBot
-@PaulTissue
 @OnlyaMrBill
 
 // Twitch Channels - Nightbot
-@PaulTissue
 @OnlyaMrBill
 
 // Miscellaneous Channels
